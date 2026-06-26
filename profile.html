@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+<div class="profile-card">
+
+    <div class="profile-pic-container">
+        <img id="profileImage" src="default.png" alt="Profile Picture">
+
+        <!-- Hidden file input -->
+        <input type="file" id="uploadPic" accept="image/*" capture="camera" hidden>
+
+        <!-- Plus button -->
+        <label for="uploadPic" class="plus-btn">+</label>
+    </div>
+
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="email" id="email" placeholder="Enter your email">
+    <input type="number" id="phone" placeholder="Enter your phone number">
+
+    <button onclick="saveProfile()">Save Profile</button>
+
+    <div id="showProfile"></div>
+
+</div>
+
+<script src="profile.js"></script>
+</body>
+</html>
