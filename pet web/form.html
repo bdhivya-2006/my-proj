@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Adoption Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <h1>🐾 Pet Adoption Application</h1>
+    <p>Please complete this application form to adopt your new companion.</p>
+
+    <form id="adoptionForm">
+
+        <!-- Personal Information -->
+        <h2>Personal Information</h2>
+        <div>
+        <label>Full Name <span> </span></label>
+        <input type="text" placeholder="Enter your full name" required>
+        <br></div>
+        <div>
+        <label>Date of Birth <span> </span></label>
+        <input type="date" required>
+        <br></div>
+        <div>
+        <label>Age <span> </span></label>
+        <input type="number" placeholder="Enter your age" required>
+        <br></div>
+        <div>
+        <label>Gender <span> </span></label>
+        <select required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+        </div>
+        <!-- Contact Information -->
+        <h2>Contact Information</h2>
+
+        <label>Email Address <span>*</span></label>
+        <input type="email" placeholder="Enter your email" required>
+        <br>
+        <label>Phone Number <span>*</span></label>
+        <input type="tel" placeholder="Enter your phone number" required>
+        <br>
+        <label>Address <span>*</span></label>
+        <textarea rows="3" placeholder="Enter your address" required></textarea>
+        <br>
+        <label>City <span>*</span></label>
+        <input type="text" placeholder="Enter your city" required>
+        <br>
+        <label>State <span>*</span></label>
+        <input type="text" placeholder="Enter your state" required>
+        <br>
+        <label>Pincode <span>*</span></label>
+        <input type="text" placeholder="Enter your pincode" required>
+
+        <!-- Employment -->
+        <h2>Employment Information</h2>
+
+        <label>Occupation <span>*</span></label>
+        <input type="text" placeholder="Enter your occupation" required>
+
+        <label>Monthly Income</label>
+        <input type="text" placeholder="Optional">
+
+        <!-- Pet Care -->
+        <h2>Pet Care Information</h2>
+
+        <label>Have you owned a pet before? <span>*</span></label>
+        <select required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label>Do you currently have pets? <span>*</span></label>
+        <select required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label>Can you provide regular food and veterinary care? <span>*</span></label>
+        <select required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <!-- Adoption -->
+        <h2>Adoption Details</h2>
+
+        <label>Pet Name <span>*</span></label>
+        <input type="text" placeholder="Enter pet name" required>
+
+        <label>Reason for Adoption <span>*</span></label>
+        <textarea rows="4" placeholder="Why do you want to adopt this pet?" required></textarea>
+
+        <label>Who will be the primary caregiver? <span>*</span></label>
+        <input type="text" placeholder="Enter name" required>
+
+        <label>Do all family members agree with this adoption? <span>*</span></label>
+        <select required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <!-- Emergency Contact -->
+        <h2>Emergency Contact</h2>
+
+        <label>Emergency Contact Name <span>*</span></label>
+        <input type="text" placeholder="Enter contact name" required>
+
+        <label>Relationship <span>*</span></label>
+        <input type="text" placeholder="Relationship" required>
+
+        <label>Emergency Contact Number <span>*</span></label>
+        <input type="tel" placeholder="Phone number" required>
+
+        <!-- Declaration -->
+        <h2>Declaration</h2>
+
+        <label>
+            <input type="checkbox" required>
+            I confirm that the information provided is true.
+        </label>
+
+        <label>
+            <input type="checkbox" required>
+            I agree to provide a safe, healthy and loving home for the adopted pet.
+        </label>
+
+        <br><br>
+
+        <button type="reset">Reset</button>
+        <button type="submit">Submit Application</button>
+        <button class="back-btn" onclick="location.href='adopt.html'"> Back</button>
+    </form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,683 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pet Categories | Wings & Whiskers</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f9ff;
+            color: #183b56;
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+        .category-navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 6%;
+            background: white;
+            box-shadow: 0 4px 18px rgba(20, 55, 85, 0.09);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            font-size: 21px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .logo img {
+            width: 42px;
+            height: 42px;
+            object-fit: contain;
+        }
+
+        .blue {
+            color: #1677c8;
+        }
+
+        .orange {
+            color: #f28c28;
+        }
+
+        .category-navbar nav {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+            flex-wrap: wrap;
+        }
+
+        .category-navbar nav a {
+            text-decoration: none;
+            color: #29445a;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .category-navbar nav a:hover,
+        .category-navbar nav a.active {
+            color: #f28c28;
+        }
+
+        /* HERO SECTION */
+        .category-hero {
+            min-height: 360px;
+            padding: 75px 20px 65px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(120deg, #e2f2ff, #fff2e4);
+        }
+
+        .hero-label {
+            display: inline-block;
+            padding: 9px 18px;
+            border-radius: 30px;
+            background: white;
+            color: #1677c8;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px #183b5610;
+        }
+
+        .category-hero h1 {
+            font-size: clamp(32px, 5vw, 54px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+            color: #183b56;
+        }
+
+        .category-hero h1 span {
+            color: #f28c28;
+        }
+
+        .category-hero p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            color: #5a7185;
+            font-size: 16px;
+        }
+
+        .hero-paw {
+            position: absolute;
+            font-size: 55px;
+            opacity: 0.12;
+            animation: floatPaw 5s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        .paw-one {
+            top: 40px;
+            left: 8%;
+        }
+
+        .paw-two {
+            bottom: 30px;
+            right: 9%;
+            animation-delay: 1.5s;
+        }
+
+        .paw-three {
+            top: 45px;
+            right: 18%;
+            font-size: 35px;
+            animation-delay: 2s;
+        }
+
+        @keyframes floatPaw {
+            0%, 100% {
+                transform: translateY(0) rotate(-10deg);
+            }
+            50% {
+                transform: translateY(-18px) rotate(10deg);
+            }
+        }
+
+        /* CATEGORY SECTION */
+        .categories-section {
+            padding: 70px 6%;
+            max-width: 1400px;
+            margin: auto;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 42px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(27px, 4vw, 36px);
+            margin-bottom: 12px;
+        }
+
+        .section-heading h2 span {
+            color: #f28c28;
+        }
+
+        .section-heading p {
+            color: #718397;
+            line-height: 1.7;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 28px;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 8px 28px rgba(30, 65, 95, 0.08);
+            border: 1px solid #e7eef5;
+            transition: transform 0.35s, box-shadow 0.35s;
+            animation: fadeUp 0.8s ease both;
+        }
+
+        .category-card:nth-child(2) {
+            animation-delay: 0.15s;
+        }
+
+        .category-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 18px 40px rgba(22, 119, 200, 0.16);
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .category-image {
+            height: 245px;
+            overflow: hidden;
+            position: relative;
+            background: #e8f2fa;
+        }
+
+        .category-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .category-card:hover .category-image img {
+            transform: scale(1.08);
+        }
+
+        .category-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: white;
+            color: #1677c8;
+            padding: 8px 13px;
+            border-radius: 25px;
+            font-size: 12px;
+            font-weight: bold;
+            box-shadow: 0 4px 12px #00000012;
+        }
+
+        .category-content {
+            padding: 25px;
+        }
+
+        .category-content h3 {
+            font-size: 25px;
+            margin-bottom: 12px;
+            color: #183b56;
+        }
+
+        .category-content p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #6b7e90;
+            min-height: 75px;
+            margin-bottom: 22px;
+        }
+
+        .explore-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 9px;
+            width: 100%;
+            padding: 14px;
+            border-radius: 10px;
+            background: #1677c8;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        .explore-btn:hover {
+            background: #f28c28;
+            transform: translateY(-2px);
+        }
+
+        /* BOTTOM MESSAGE */
+        .adoption-banner {
+            margin: 0 6% 65px;
+            padding: 38px 25px;
+            text-align: center;
+            border-radius: 22px;
+            background: linear-gradient(120deg, #1677c8, #24558a);
+            color: white;
+        }
+
+        .adoption-banner h2 {
+            font-size: clamp(23px, 4vw, 32px);
+            margin-bottom: 12px;
+        }
+
+        .adoption-banner p {
+            line-height: 1.8;
+            color: #e5f3ff;
+        }
+
+        .heart {
+            display: inline-block;
+            color: #ffb267;
+            animation: heartbeat 1.2s infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.25); }
+        }
+
+        /* FOOTER */
+        .category-footer {
+            text-align: center;
+            padding: 25px;
+            background: white;
+            color: #6b7e90;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 950px) {
+            .category-navbar {
+                flex-direction: column;
+            }
+
+            .category-navbar nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .category-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .category-navbar {
+                padding: 15px;
+            }
+
+            .category-navbar nav {
+                gap: 12px;
+            }
+
+            .category-navbar nav a {
+                font-size: 12px;
+            }
+
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .categories-section {
+                padding: 45px 5%;
+            }
+
+            .category-image {
+                height: 230px;
+            }
+
+            .adoption-banner {
+                margin: 0 5% 40px;
+            }
+
+            .category-content p {
+                min-height: 0;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+        }
+                .wishlist {
+            border: none;
+            background: transparent;
+            font-size: 32px;
+            cursor: pointer;
+            padding: 5px;
+            margin-bottom: 10px;
+            display: inline-block;
+            line-height: 1;
+        }
+
+     
+/* WISHLIST HEART */
+.wishlist {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-left: 15px;
+    background: #f28c28;
+    color: white;
+    border-radius: 50%;
+    font-size: 25px;
+    text-decoration: none;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.wishlist:hover {
+    background: #1677c8;
+    color: white;
+    transform: scale(1.2);
+}
+
+/* ACTIVE WISHLIST */
+.wishlist.active {
+    color: red;
+}
+
+/* WISHLIST ICON LINK */
+.wishlist-icon {
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* POSITION WISHLIST AT RIGHT */
+.nav-links li:has(.wishlist) {
+    margin-left: auto;
+}
+
+/* WISHLIST HEART - MATCH PETS PAGE */
+.wishlist {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-left: 15px;
+    color: #ff477e;
+    background: transparent;
+    font-size: 25px;
+    text-decoration: none;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.wishlist:hover {
+    color: #ff477e;
+    background: transparent;
+    transform: scale(1.2);
+}
+
+/* ORANGE COUNT BADGE */
+#wishlist-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 5px;
+    margin-left: 5px;
+    border-radius: 50%;
+    background: #ff7518;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+    </style>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body class="category-page">
+
+    <!-- NAVBAR -->
+    <header class="category-navbar">
+
+        <a href="index.html" class="logo">
+            <img src="log.png" alt="Wings & Whiskers logo">
+            <span>
+                <span class="blue">Wings</span>
+                <span class="orange">& Whiskers</span>
+            </span>
+        </a>
+        
+
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pets.html">Pets</a>
+            <a href="cate.html" class="active">Categories</a>
+            <a href="service.html">Services</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+<a href="wishlist.html" class="wishlist">❤️ <span id="wishlist-count">0</span></a>
+
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="category-hero">
+
+        <span class="hero-paw paw-one">🐾</span>
+        <span class="hero-paw paw-two">🐾</span>
+        <span class="hero-paw paw-three">🐾</span>
+
+        <div class="hero-label">FIND YOUR PERFECT COMPANION</div>
+
+        <h1>Every Pet Has a <span>Story</span></h1>
+
+        <p>
+            From playful puppies to adorable cats and beautiful birds,
+            discover your new best friend and give them a loving forever home.
+        </p>
+
+    </section>
+
+    <!-- CATEGORIES -->
+    <main class="categories-section">
+
+        <div class="section-heading">
+            <h2>Explore Pet <span>Categories</span></h2>
+            <p>Choose your favourite companion and start your adoption journey.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <!-- DOGS -->
+            <article class="category-card">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=900&q=85"
+                        alt="Golden retriever dog"
+                        loading="lazy">
+
+                    <span class="category-badge">Loyal Friends</span>
+                </div>
+
+                <div class="category-content">
+                    <h3>🐶 Dogs</h3>
+
+                    <p>
+                        Meet loving, playful, and loyal dogs who are ready
+                        to fill your home with happiness and unforgettable memories.
+                    </p>
+
+                    <a href="pets.html#dogs"
+                       class="explore-btn"
+                       data-category-link="dogs">
+                        Explore Dogs <span>→</span>
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- CATS -->
+            <article class="category-card">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=900&q=85"
+                        alt="Cute cat looking at the camera"
+                        loading="lazy">
+
+                    <span class="category-badge">Gentle Companions</span>
+                </div>
+
+                <div class="category-content">
+                    <h3>🐱 Cats</h3>
+
+                    <p>
+                        Discover affectionate, curious, and independent cats
+                        who can bring comfort, warmth, and fun into your life.
+                    </p>
+
+                    <a href="pets.html#cats"
+                       class="explore-btn"
+                       data-category-link="cats">
+                        Explore Cats <span>→</span>
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- BIRDS -->
+            <article class="category-card">
+
+                <div class="category-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1549608276-5786777e6587?auto=format&fit=crop&w=900&q=85"
+                        alt="Colourful pet bird perched on a branch"
+                        loading="lazy">
+
+                    <span class="category-badge">Colourful Friends</span>
+                </div>
+
+                <div class="category-content">
+                    <h3>🐦 Birds</h3>
+
+                    <p>
+                        Explore beautiful, intelligent birds whose charming
+                        personalities and cheerful sounds brighten every day.
+                    </p>
+
+                    <a href="pets.html#birds"
+                       class="explore-btn"
+                       data-category-link="birds">
+                        Explore Birds <span>→</span>
+                    </a>
+                </div>
+
+            </article>
+            <!-- FISH -->
+<article class="category-card">
+
+    <div class="category-image">
+        <img
+            src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=900&q=85"
+            alt="Colourful tropical fish swimming underwater"
+            loading="lazy">
+
+        <span class="category-badge">Colourful Swimmers</span>
+    </div>
+
+    <div class="category-content">
+        <h3>🐠 Fish</h3>
+
+        <p>
+            Discover beautiful aquarium fish with vibrant colours
+            and graceful movements that bring life to your aquarium.
+        </p>
+
+        <a href="pets.html#fish"
+           class="explore-btn"
+           data-category-link="fish">
+            Explore Fish <span>→</span>
+        </a>
+    </div>
+
+</article>
+
+        </div>
+
+    </main>
+
+    <!-- UNIQUE ADOPTION MESSAGE -->
+    <section class="adoption-banner">
+
+        <h2>A Little Love Can Change a Life <span class="heart">♥</span></h2>
+
+        <p>
+            Your best friend might be waiting for you.
+            Explore our pets and take the first step towards adoption.
+        </p>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="category-footer">
+        © 2026 Wings & Whiskers. Every Paw Deserves a Loving Home. 🐾
+    </footer>
+
+</body>
+</html>

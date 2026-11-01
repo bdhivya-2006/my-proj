@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adopt Pet | Wings & Whiskers</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+         <div class="logo">
+        <img src="log.png" class="logo-icon" alt="Wings & Whiskers Logo">
+
+        <div class="logo-name">
+            <span class="blue">Wings</span>
+            <span class="amp">&amp</span>
+            <span class="orange">Whiskers</span>
+        </div>
+    </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pets.html">Pets</a> 
+            <a href="cate.html">Category</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+
+            <a href="wishlist.html" class="wishlist-icon">
+                ❤️ <span id="wishlist-count">0</span>
+            </a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- SELECTED PET DETAILS -->
+
+    <center>
+
+        <h2>🐾 Pet Details</h2>
+
+        <div id="petDetails"></div>
+
+    </center>
+
+    <hr>
+
+    <!-- FOOTER -->
+
+    <footer align="center">
+
+        <p>&copy; 2026 Pet Adoption Website</p>
+
+        <p>Email: petadoption@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const selectedPet =
+            JSON.parse(localStorage.getItem("selectedPet"));
+
+        const petDetails =
+            document.getElementById("petDetails");
+
+
+        if (selectedPet) {
+
+            petDetails.innerHTML = `
+
+                <img src="${selectedPet.image}"
+                     width="250"
+                     height="250"
+                     alt="${selectedPet.name}">
+
+                <h2>${selectedPet.name}</h2>
+
+                <p>
+                    <b>Type:</b> ${selectedPet.type}
+                </p>
+
+                <p>
+                    <b>Age:</b> ${selectedPet.age}
+                </p>
+
+                <p style="max-width:600px;">
+                    ${selectedPet.description}
+                </p>
+
+                <br>
+
+                <a href="form.html">
+                    <button type="button">
+                        Adopt ${selectedPet.name}
+                    </button>
+                </a>
+
+            `;
+
+        } else {
+
+            petDetails.innerHTML = `
+
+                <h3>No pet selected.</h3>
+
+                <a href="pets.html">
+                    <button type="button">
+                        View Pets
+                    </button>
+                </a>
+
+            `;
+
+        }
+
+    </script>
+
+</body>
+
+</html>

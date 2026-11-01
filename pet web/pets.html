@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Available Pets | Wings & Whiskers</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Wishlist heart button */
+        .wishlist {
+            border: none;
+            background: transparent;
+            font-size: 32px;
+            cursor: pointer;
+            padding: 5px;
+            margin-bottom: 10px;
+            display: inline-block;
+            line-height: 1;
+        }
+
+        .wishlist:hover {
+            transform: scale(1.2);
+        }
+
+        .wishlist.active {
+            color: red;
+        }
+
+        .wishlist-icon {
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        td {
+            vertical-align: top;
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+        <img src="log.png" class="logo-icon" alt="Wings & Whiskers Logo">
+
+        <div class="logo-name">
+            <span class="blue">Wings</span>
+            <span class="amp">&amp</span>
+            <span class="orange">Whiskers</span>
+        </div>
+    </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="pets.html">Pets</a>
+            <a href="cate.html">Category</a>
+            <a href="service.html">Service</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+
+            <a href="wishlist.html" class="wishlist-icon">
+                ❤️ <span id="wishlist-count">0</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <hr>
+
+
+    <!-- ================= TITLE ================= -->
+
+    <center>
+        <h2>Choose Your New Best Friend ❤️</h2>
+    </center>
+
+
+    <!-- ================= PETS ================= -->
+
+    <table align="center" cellpadding="20" cellspacing="30">
+    
+<tr id="dogs" class="pet-category-heading">
+    <th colspan="5">🐶 Dogs</th>
+</tr>
+
+
+        <!-- ROW 1 -->
+
+        <tr>
+
+            <!-- BRUNO -->
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="chow.jpg"
+                     width="180"
+                     height="180"
+                     alt="Bruno">
+
+                <h3>Chow Chow</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b> 2 Months</p>
+
+                <a href="adopt.html">
+                    <button type="button"  onclick="selectPet('Bruno',
+                    'chow.jpg',
+                    'Dog',
+                    '2 Months',
+                    'Teddy is a fluffy and charming Chow Chow who has a calm and loyal personality. He enjoys spending time with his family and exploring his surroundings. Teddy is independent but caring toward the people he trusts and makes a wonderful companion for a responsible family. He is looking for a loving home where he can receive proper care, attention, and a safe forever home.')">
+                    Adopt</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="lab.jpg"
+                     width="180"
+                     height="180"
+                     alt="Bruno">
+
+                <h3>Labrador Retriever</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b> 4 Years</p>
+
+                <a href="adopt.html">
+                    <button type="button"  onclick="selectPet('Max',
+                    'lab.jpg',
+                    'Dog',
+                    '4 Years',
+                    'Max is a friendly and energetic Labrador Retriever who loves playing, running, and spending time with people. He is intelligent, affectionate, and eager to learn. Max enjoys outdoor activities and gets along well with people and other dogs. He is looking for a caring family who can give him plenty of love, attention, and a safe forever home.')">
+                    Adopt</button>
+                </a>
+
+            </td>
+
+            
+
+
+            <!-- BEAGLE -->
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="beagle.jpg"
+                     width="180"
+                     height="180"
+                     alt=""BEAGLE>
+
+                <h3>Beagle</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b> 4 Months</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Buddy',
+        'beagle.jpg',
+        'Dog',
+        '4 Months',
+        'Buddy is a friendly and playful Beagle who loves exploring, playing, and spending time with people. He is curious, energetic, and affectionate, making him a wonderful companion for an active family. Buddy enjoys walks and outdoor activities and gets along well with people and other pets. He is looking for a caring family who can provide him with love, attention, and a safe forever home.')">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+
+            <!-- POMERANIAN -->
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Common_Health_Problems_in_Pomeranians.webp"
+                     width="180"
+                     height="180"
+                     alt="Pomeranian">
+
+                <h3>Pomeranian</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b> 2 Months</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Pomeranian',
+        'Common_Health_Problems_in_Pomeranians.webp',
+        'Dog',
+        '2 Months',
+        'Pomeranian is a small, cute, and energetic puppy who loves playing and spending time with people. This adorable puppy is looking for a caring family that can provide proper care, attention, and a loving forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="german shepherd.avif"
+                     width="180"
+                     height="180"
+                     alt="Pomeranian">
+
+                <h3>German Shepherd</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b> 10 Months</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Rocky',
+        'german Shepherd.avif',
+        'Dog',
+        '10 Months',
+        'Rocky is a loyal and intelligent German Shepherd who enjoys playing, walking, and spending time with his family. He is energetic, confident, and eager to learn. Rocky is affectionate with the people he trusts and enjoys outdoor activities. He is looking for a caring family who can provide him with love, attention, regular exercise, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+        </tr>
+        <tr>
+                <td align="center">
+
+                <button type="button"class="wishlist" onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Shih Tzu.jpeg" width="180" height="180" alt="Shih Tzu">
+
+                <h3>Shih Tzu</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b> 1 Year</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Coco',
+        'shih Tzu.jpeg',
+        'Dog',
+        '1 Year',
+        'Coco is a sweet and playful Shih Tzu who loves cuddles, playing with toys, and spending time with people. She is friendly, affectionate, and cheerful, making her a lovely companion for families. Coco enjoys gentle walks and relaxing at home with her loved ones. She is looking for a caring family who can provide her with plenty of love, attention, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"class="wishlist" onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Dachshund.jpg" width="180" height="180" alt="Shih Tzu">
+
+                <h3>Dachshund</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b>2 Year</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Oscar',
+        'Dachshund.jpg',
+        'Dog',
+        '2 Year',
+        'Oscar is a playful and affectionate Dachshund who loves exploring, playing with toys, and spending time with people. He is curious, loyal, and full of energy. Oscar enjoys short walks and relaxing with his family. He is looking for a caring family who can give him love, attention, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+            <td align="center">
+
+                <button type="button"class="wishlist" onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Cocker Spaniel.jpg" width="180" height="180" alt="Shih Tzu">
+
+                <h3>Cocker Spaniel</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b>4 Year</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Daisy',
+        'Cocker Spaniel.jpg',
+        'Dog',
+        '4 Year',
+        'Daisy is a cheerful and affectionate Cocker Spaniel who loves playing, going for walks, and spending time with people. She is friendly, gentle, and playful, making her a wonderful companion for families. Daisy enjoys outdoor activities and loves receiving attention from her loved ones. She is looking for a caring family who can give her plenty of love, attention, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+             <td align="center">
+
+                <button type="button"class="wishlist" onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Rottweiler.jpg" width="180" height="180" alt="Shih Tzu">
+
+                <h3>Rottweiler</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b>2 Year</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Leo',
+        'Rottweiler.jpg',
+        'Dog',
+        '2 Year',
+        'Leo is a loyal and intelligent Rottweiler who enjoys spending time with his family, playing, and going for walks. He is confident, affectionate, and attentive to the people around him. Leo enjoys regular exercise and learning new activities. He is looking for a responsible and caring family who can provide him with love, attention, training, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"class="wishlist" onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="pug.jpg" width="180" height="180" alt="Shih Tzu">
+
+                <h3>Pug</h3>
+
+                <p><b>Type:</b> Dog</p>
+
+                <p><b>Age:</b>1 Year</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Charlie',
+        'pug.jpg',
+        'Dog',
+        '1 Year',
+        'Charlie is a cheerful and affectionate Pug who loves cuddling, playing with toys, and spending time with his family. He is friendly, playful, and loves being around people. Charlie enjoys short walks and relaxing at home with his loved ones. He is looking for a caring family who can provide him with plenty of love, attention, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+        </tr>
+
+<tr id="cats" class="pet-category-heading">
+    <th colspan="5">🐱 Cats</th>
+</tr>
+
+        <!-- ROW 2 -->
+        <tr>
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="persian.jpg"
+                     width="180"
+                     height="180"
+                     alt="Persian">
+                <h3>Persian</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 2 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Luna',
+        'persian.jpg',
+        'Cat',
+        '2 Months',
+        'Luna is a beautiful and gentle Persian cat who loves relaxing, cuddling, and spending time with her family. She has a sweet and affectionate personality and enjoys a calm and comfortable environment. Luna loves gentle playtime and receiving attention from the people around her. She is looking for a loving family who can provide her with care, attention, regular grooming, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Siamese.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+                <h3>Siamese</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 4 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Bella',
+        'Siamese.jpg',
+        'Cat',
+        '4 Months',
+        'Bella is a beautiful and playful Siamese cat who loves spending time with people and exploring her surroundings. She is intelligent, affectionate, and social, making her a wonderful companion for a loving family. Bella enjoys playing with toys, receiving attention, and relaxing with her favorite people. She is looking for a caring family who can provide her with love, attention, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Maine Coon.jpg"
+                     width="180"
+                     height="180"
+                     alt=" ">
+                <h3>Maine Coon</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 6 Weeks</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Leo',
+        'Maine Coon.jpg',
+        'Cat',
+        '6 Weeks',
+        'Leo is a gentle and friendly Maine Coon who loves exploring, playing, and spending time with his family. He is intelligent, affectionate, and enjoys interactive play with toys. Leo has a calm and friendly nature and makes a wonderful companion for a loving family. He is looking for a caring home where he can receive plenty of love, attention, and proper grooming.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Bengal.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+                <h3>Bengal</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b>5 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Tiger',
+        'Bengal.jpg',
+        'Cat',
+        '5 Months',
+        'Tiger is a beautiful and energetic Bengal cat who loves playing, exploring, and spending time with people. He is intelligent, curious, and enjoys interactive toys and activities. Tiger has a friendly and playful nature and can be a wonderful companion for an active family. He is looking for a caring home where he can receive plenty of love, attention, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Ragdoll.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+                <h3>Ragdoll</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 8 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Daisy',
+        'Ragdoll.jpg',
+        'Cat',
+        '8 Months',
+        'Daisy is a beautiful and gentle Ragdoll cat who loves cuddling, relaxing, and spending time with her family. She has a calm and affectionate personality and enjoys gentle playtime and attention. Daisy is friendly and easygoing, making her a lovely companion for a caring family. She is looking for a loving home where she can feel safe, comfortable, and cared for.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="British Shorthair.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+                <h3>British Shorthair</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 7 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Milo',
+        'British Shorthair.jpg',
+        'Cat',
+        '7 Months',
+        'Milo is a handsome and gentle British Shorthair cat who enjoys relaxing, playing, and spending time with his family. He has a calm and friendly personality and loves receiving gentle attention. Milo is independent but affectionate and makes a wonderful companion for a loving family. He is looking for a caring home where he can feel safe, comfortable, and loved.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="American Shorthair.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+                <h3>American Shorthair</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 6 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Max',
+        'American Shorthair.jpg',
+        'Cat',
+        '6 Months',
+        'Max is a friendly and playful American Shorthair cat who loves exploring, playing with toys, and spending time with his family. He has a calm and affectionate personality and enjoys both playtime and relaxing at home. Max is an easygoing companion who would be happy in a loving family. He is looking for a caring home where he can receive plenty of love, attention, and care.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Domestic Shorthair.jpg"
+                     width="180"
+                     height="180"
+                     alt=" ">
+                <h3>Domestic Shorthair</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 8 Weeks</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Kitty',
+        'Domestic Shorthair.jpg',
+        'Cat',
+        '8 Weeks',
+        'Kitty is a sweet and playful Domestic Shorthair cat who loves exploring, playing with toys, and spending time with people. She has a friendly and affectionate nature and enjoys both fun activities and relaxing at home. Kitty is an adaptable companion who can bring lots of happiness to a loving family. She is looking for a caring home where she can receive plenty of love, attention, and care.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Bombay.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+                <h3>Bombay</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b>3 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Shadow',
+        'Bombay.jpg',
+        'Cat',
+        '3 Months',
+        'Shadow is a beautiful Bombay cat with a shiny black coat and a sweet, affectionate personality. He loves playing, exploring, and spending time with his family. Shadow is social and intelligent and enjoys receiving attention and cuddles from the people around him. He is looking for a caring family who can provide him with love, attention, and a safe forever home.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+
+            <td align="center">
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+                <br>
+                <img src="Himalayan.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+                <h3>Himalayan</h3>
+                <p><b>Type:</b> Cat</p>
+                <p><b>Age:</b> 4 Months</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Snowy',
+        'Himalayan.jpg',
+        'Cat',
+        '4 Months',
+        'Snowy is a beautiful and gentle Himalayan cat who loves relaxing, cuddling, and spending time with her family. She has a calm and affectionate personality and enjoys gentle play and receiving attention. Snowy loves a peaceful and comfortable environment and makes a wonderful companion for a caring family. She is looking for a loving home where she can receive proper grooming, care, and plenty of affection.'
+        )">
+    Adopt
+</button>
+                </a>
+            </td>
+        </tr>
+        
+<tr id="birds" class="pet-category-heading">
+    <th colspan="5">🐦 Birds</th>
+</tr>
+
+        <tr>
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="cocktail.jpg"
+                     width="180"
+                     height="180"
+                     alt="Cockatiel">
+
+                <h3>Cocktaile</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 6 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Cockatiel',
+        'Cocktaile.jpg',
+        'Bird',
+        '6 Weeks',
+        'Cockatiel is a cheerful and friendly bird who loves making cute sounds and interacting with people. This lovely bird is looking for a peaceful and caring home with lots of attention and love.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Lovebird.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Love birds</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 3 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Peach',
+        'lovebird.jpg',
+        'Bird',
+        '3 Weeks',
+        'Peach is a cheerful and colorful Lovebird who loves playing, exploring, and spending time around people. She is social, active, and affectionate and enjoys interacting with her family. Peach can be a wonderful companion for someone who enjoys caring for birds and giving them plenty of attention. She is looking for a loving home where she can feel safe, happy, and cared for.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Macaw.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Macaw</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 5 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Blue',
+        'Macaw.jpg',
+        'Bird',
+        '5 Weeks',
+        'Blue is a beautiful and intelligent Macaw who loves interacting with people, playing with toys, and exploring his surroundings. He is social, playful, and enjoys spending time with his family. Blue can be a wonderful companion for a caring bird lover who can provide plenty of attention, enrichment, and a safe environment. He is looking for a loving home where he can stay happy, active, and well cared for.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Canary.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Canary</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 2 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Goldie',
+        'Canary.jpg',
+        'Bird',
+        '2 Weeks',
+        'Goldie is a cheerful and beautiful Canary who loves singing and enjoying peaceful surroundings. She is gentle, active, and easy to admire, with a lovely personality that can brighten any home. Goldie enjoys spending time in a comfortable and safe environment and is looking for a caring family who can provide proper care, attention, and a happy home.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Budgerigar.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                 <h3>Budgerigar</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 2 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Kiwi',
+        'Budgerigar.jpg',
+        'Bird',
+        '2 Weeks',
+        'Kiwi is a cheerful and playful Budgerigar who loves chirping, exploring, and interacting with people. He is active, friendly, and enjoys playing with toys and spending time with his family. Kiwi can be a lovely companion for a caring bird-loving family. He is looking for a safe and happy home where he can receive plenty of attention, care, and love.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+        </tr>
+        <tr>
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Dove.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Dove</h3>
+                <p><b>Type:</b> Bird</p>
+                <p><b>Age:</b> 4 Weeks</p>
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Pearl',
+        'Dove.jpg',
+        'Bird',
+        '4 Weeks',
+        'Pearl is a beautiful and gentle Dove who loves peaceful surroundings and spending time with her family. She has a calm and friendly nature and enjoys flying, exploring, and resting in a comfortable space. Pearl can be a lovely companion for a caring family who can provide a safe and peaceful home. She is looking for a loving family where she can feel happy, secure, and well cared for.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Pigeon.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Pigeon</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 10 days</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Sky',
+        'Pigeon.jpg',
+        'Bird',
+        '10 days',
+        'Sky is a gentle and friendly Pigeon who enjoys flying, exploring, and spending time in a peaceful environment. Sky has a calm and social nature and can become comfortable around caring people. Sky is looking for a safe and loving home where he can receive proper care, attention, and plenty of space to stay happy and active.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Finch.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Finch</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 4 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Piku',
+        'Finch.jpg',
+        'Bird',
+        '4 Weeks',
+        'Piku is a cheerful and active Finch who loves chirping, flying, and exploring her surroundings. She has a gentle and social personality and enjoys being around other birds. Piku is looking for a safe and comfortable home where she can stay happy, active, and well cared for. 🐦💛'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Indian Ringneck Parrot.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Indian Ringneck Parrot</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 9 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Rio',
+        'Indian Ringneck Parrot.jpg',
+        'Bird',
+        '9 Weeks',
+        'Rio is a beautiful and intelligent Indian Ringneck Parrot who loves exploring, playing with toys, and interacting with people. He is social, curious, and enjoys spending time with his family. Rio is looking for a caring home where he can receive plenty of attention, enrichment, and a safe environment. 🐦💚'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+            <td align="center">
+
+                <button type="button"
+                        class="wishlist"
+                        onclick="togglewishlist(this)">♡</button>
+
+                <br>
+
+                <img src="Green-Cheek Conure.jpg"
+                     width="180"
+                     height="180"
+                     alt="">
+
+                <h3>Green-Cheek Conure</h3>
+
+                <p><b>Type:</b> Bird</p>
+
+                <p><b>Age:</b> 3 Weeks</p>
+
+                <a href="adopt.html">
+                    <button type="button"
+        onclick="selectPet(
+        'Mango',
+        'Green-Cheek Conure.jpg',
+        'Bird',
+        '3 Weeks',
+        'Mango is a cheerful and playful Green-Cheek Conure who loves exploring, playing with toys, and interacting with people. He is curious, affectionate, and enjoys spending time with his family. Mango has a lively personality and can be a wonderful companion for a caring bird-loving family. He is looking for a safe and loving home where he can receive plenty of attention, enrichment, and care.'
+        )">
+    Adopt
+</button>
+                </a>
+
+            </td>
+        </tr>
+        <tr id="fish" class="pet-category-heading">
+    <th colspan="5">🐬Fish</th>
+</tr>
+        <tr>
+            <td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="gold.jpg" width="180" height="180" alt="Goldfish">
+    <h3>Goldfish</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 3 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Goldie','gold.jpg','Fish','3 Months','Goldie is a beautiful orange goldfish who needs clean, filtered water, a spacious aquarium, and proper care.<p>Goldie is a beautiful orange goldfish who gracefully swims around the aquarium. Goldfish need clean, filtered water and enough swimming space. Goldie is looking for a responsible home with a suitable aquarium. 🐠🧡')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="beta.jpg" width="180" height="180" alt="Betta Fish">
+    <h3>Betta Fish</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 4 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Blue','beta.jpg','Fish','4 Months','Blue is a colourful betta fish with flowing fins. Blue needs a warm, filtered aquarium and suitable individual housing.Blue is a colourful betta fish with flowing fins and a curious personality. Blue needs a warm, filtered aquarium and a peaceful environment. Male bettas generally need to live separately from other bettas. 💙')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Neon Tetra.jpg" width="180" height="180" alt="Neon Tetra">
+    <h3>Neon Tetra</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 3 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Neon','Neon Tetra.jpg','Fish','3 Months','Neon is a small tropical fish with blue and red stripes. Neon tetras need clean, stable water and a group of compatible companions.<p>Neon is a tiny tropical fish with bright blue and red stripes. Neon tetras are peaceful and social, so they thrive in groups in a well-maintained aquarium. 💙❤️')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Guppy.jpg" width="180" height="180" alt="Guppy">
+    <h3>Guppy</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 2 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Rainbow','Guppy.jpg','Fish','2 Months','Rainbow is a colourful guppy with a patterned tail. Guppies need clean water, a suitable aquarium, and compatible companions.Rainbow is a lively guppy with a colourful patterned tail. Guppies are active freshwater fish that enjoy clean water, a suitable aquarium, and compatible tank mates.')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Koi Fish.jpg" width="180" height="180" alt="Koi Fish">
+    <h3>Koi Fish</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 6 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Sunny','Koi Fish.jpg','Fish','6 Months','Sunny is a decorative koi fish with colourful patterns. Koi need a spacious pond, suitable filtration, and careful water-quality management.Sunny is a decorative koi fish with beautiful orange, white, and black patterns. Koi grow large and need a spacious, well-filtered pond with good water quality. 🧡')">Adopt</button>
+    </a>
+</td>
+        </tr>
+        <tr>
+            <td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Molly Fish.jpg" width="180" height="180" alt="Molly Fish">
+    <h3>Molly Fish</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 3 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Shadow','Molly Fish.jpg','Fish','3 Months','Shadow is an active molly fish. Mollies need clean water, enough swimming space, and compatible tank mates.<p>Shadow is an active molly fish known for its graceful swimming and varied colours. Mollies need clean water, enough swimming room, and compatible aquarium companions. 🐟</p>')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Platy Fish.jpg" width="180" height="180" alt="Platy Fish">
+    <h3>Platy Fish</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 2 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Peach','Platy Fish.jpg','Fish','2 Months','Peach is a colourful platy fish. Platies need clean water, an appropriate aquarium, and compatible community fish.<p>Peach is a cheerful platy fish with bright colours and an active personality. Platies are peaceful freshwater fish that need a clean aquarium and compatible community fish. 🧡</p>')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Angelfish.jpg" width="180" height="180" alt="Angelfish">
+    <h3>Angelfish</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 4 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Angel','Angelfish.jpg','Fish','4 Months','Angel is an elegant tropical angelfish. Angelfish need a tall aquarium, stable water conditions, and compatible tank mates.<p>Angel is an elegant tropical fish with tall fins and distinctive markings. Angelfish need a tall aquarium, suitable water conditions, and carefully selected tank mates. 🐠')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Discus Fish.jpg" width="180" height="180" alt="Discus Fish">
+    <h3>Discus Fish</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 5 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Ruby','Discus Fish.jpg','Fish','5 Months','Ruby is a colourful discus fish. Discus need stable water conditions, a suitable aquarium, and attentive care.<p>Ruby is a striking discus fish with a round body and vivid colours. Discus require stable water conditions, an appropriately sized aquarium, and attentive care. ❤️')">Adopt</button>
+    </a>
+</td>
+
+<td align="center">
+    <button type="button" class="wishlist"
+        onclick="togglewishlist(this)">♡</button>
+    <br>
+    <img src="Zebra Danio.jpg" width="180" height="180" alt="Zebra Danio">
+    <h3>Zebra Danio</h3>
+    <p><b>Type:</b> Fish</p>
+    <p><b>Age:</b> 3 Months</p>
+    <a href="adopt.html">
+        <button type="button" onclick="selectPet('Dash','Zebra Danio.jpg','Fish','3 Months','Dash is an active zebra danio with blue and silver stripes. Zebra danios need clean water, swimming space, and a group of companions.<p>Dash is an energetic zebra danio with attractive blue and silver stripes. Zebra danios are active swimmers that do best in groups and need a well-maintained aquarium. 🐟</p>')">Adopt</button>
+    </a>
+</td>
+        </tr>
+    </table>
+
+
+    <hr>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer align="center">
+
+        <p>&copy; 2026 Pet Adoption Website</p>
+
+        <p>Email: petadoption@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
